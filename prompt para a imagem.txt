@@ -1,0 +1,6 @@
+this kind of lighting effect i want to add on my portrait image also similar kind of background and overall feel give me a short prompt wich i can give to ai and it generate similar effect on my image
+
+
+Transform my portrait into a dramatic, cinematic editorial photoshoot. Use intense **magenta and soft red lighting**, with vibrant neon purple rim lights illuminating the edges of my hair, face, and shoulders. Create a dark purple-to-black gradient background. Add deep shadows, high contrast, subtle skin highlights, and moody atmospheric lighting. Maintain my original facial features, identity, hairstyle, and natural skin texture. Premium fashion photography, mysterious atmosphere, ultra-realistic, professional studio lighting, 4K quality.
+
+generate smoot scroll animation with provided file. animation should be smooth and dont add any other componentes or elements. 

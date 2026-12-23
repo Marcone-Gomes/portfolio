@@ -1,0 +1,1 @@
+"Sempre consulte o arquivo DESIGN_SYSTEM.md antes de criar ou editar qualquer componente visual. Nunca use cores hexadecimais ou estilos fora dos tokens definidos nesse arquivo."
