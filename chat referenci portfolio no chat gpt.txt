@@ -1,0 +1,35 @@
+Quero continuar meu projeto de portfólio integrado ao Supabase.
+
+**Contexto atual:**
+
+Estou criando dois ambientes:
+- `portfolio-principal`: ambiente definitivo.
+- `portfolio-homologação`: ambiente de testes.
+
+Já criamos o projeto de homologação e configuramos o Storage:
+- Bucket: `portfolio-images`
+- Acesso público: ativado.
+- Limite de arquivos: 10 MB.
+- Tipos permitidos: PNG, JPEG e WEBP.
+
+Já enviei seis imagens:
+1. `work-cracha-sus.png`
+2. `work-astro-colegio.png`
+3. `work-bruno-gomes.png`
+4. `work-all-hype.jpg`
+5. `work-sonic-2.png`
+6. `work-all-hype-2.jpg` — imagem adicional que deve ser preservada, mas não faz parte do Seed inicial.
+
+Os cinco primeiros arquivos são os projetos canônicos do Seed.
+
+**Próxima etapa:**
+
+Quero começar a preparar a estrutura do banco de dados de homologação, criando e conferindo as tabelas, restrições, funções, triggers e políticas de segurança.
+
+Já elaboramos um Seed SQL com validações, transação `READ COMMITTED`, trava consultiva e limite de cinco projetos em destaque.
+
+**Como quero trabalhar:**
+
+Sou iniciante no Supabase. Preciso de explicações claras, passo a passo, trabalhando uma etapa por vez. Sempre quero conferir as telas e os códigos antes de executar qualquer operação.
+
+Não execute alterações nem presuma que algo foi configurado sem minha confirmação.
